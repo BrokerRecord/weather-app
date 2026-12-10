@@ -114,6 +114,6 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE).
 
 ## 📧 Contact
 
-**Awa Mbaye** — [@your-handle](https://github.com/BrokerRecord)
+**Awa Mbaye**
 
 Project Link: [https://github.com/BrokerRecord/weather-app](https://github.com/BrokerRecord/weather-app)
