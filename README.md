@@ -17,7 +17,7 @@ A modern, real-time weather app built with **vanilla JavaScript**, **HTML**, and
 
 ## 🚀 Demo
 
-> Live demo: [BrokerRecord.github.io/weather-app](https://BrokerRecord.github.io/weather-app) _(after you deploy)_
+> Live demo: [BrokerRecord.github.io/weather-app](https://BrokerRecord.github.io/weather-app)
 
 ## 🛠️ Tech Stack
 
