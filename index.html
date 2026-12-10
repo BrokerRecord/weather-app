@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A modern, real-time weather app built with vanilla JavaScript and the free Open-Meteo API." />
+    <meta name="author" content="Your Name" />
+    <meta name="keywords" content="weather, open-meteo, javascript, api, vanilla-js" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="My Weather App" />
+    <meta property="og:description" content="Get real-time weather updates for any city in the world." />
+    <meta property="og:type" content="website" />
+
+    <title>My Weather App 🌤️</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+    <main class="weather-card" role="main">
+        <header>
+            <h1>Weather Now 🌍</h1>
+            <p class="subtitle">Real-time weather from anywhere</p>
+        </header>
+
+        <section class="search-box" aria-label="City search">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name (e.g. London)"
+                value="London"
+                aria-label="City name"
+                autocomplete="off"
+            />
+            <button id="searchBtn" aria-label="Search weather">Search</button>
+        </section>
+
+        <div id="loading" class="hidden" role="status" aria-live="polite">
+            <div class="spinner"></div>
+            <p>Loading weather...</p>
+        </div>
+
+        <div id="errorMsg" class="hidden error" role="alert" aria-live="assertive"></div>
+
+        <section id="weatherResult" class="hidden" aria-live="polite">
+            <h2 id="cityName">--</h2>
+            <p id="localTime" class="local-time">--</p>
+
+            <div class="temp-display">
+                <span id="weatherIcon">🌡️</span>
+                <span id="temperature">--</span><span class="unit">°C</span>
+            </div>
+            <p id="weatherDesc" class="desc">--</p>
+
+            <div class="details">
+                <div class="detail-item">
+                    <span>💧 Humidity</span>
+                    <span id="humidity">--%</span>
+                </div>
+                <div class="detail-item">
+                    <span>💨 Wind Speed</span>
+                    <span id="windSpeed">-- km/h</span>
+                </div>
+                <div class="detail-item">
+                    <span>🌡️ Feels Like</span>
+                    <span id="feelsLike">--°C</span>
+                </div>
+            </div>
+
+            <button id="unitToggle" class="unit-toggle" aria-label="Toggle temperature unit">
+                Switch to °F
+            </button>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>
+            Powered by
+            <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>
+            · Made with ❤️ by
+            <a href="https://github.com/BrokerRecord" target="_blank" rel="noopener noreferrer">Awa Mbaye</a>
+        </p>
+    </footer>
+
+    <!-- Scripts (order matters) -->
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

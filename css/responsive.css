@@ -1,0 +1,40 @@
+/* ============================================
+   Responsive Breakpoints
+   ============================================ */
+
+@media (max-width: 480px) {
+    .weather-card {
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .temp-display {
+        font-size: 52px;
+    }
+
+    #weatherIcon {
+        font-size: 40px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .details {
+        gap: 6px;
+    }
+
+    .detail-item {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 768px) {
+    .weather-card {
+        max-width: 500px;
+    }
+}
