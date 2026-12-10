@@ -27,14 +27,14 @@ A modern, real-time weather app built with **vanilla JavaScript**, **HTML**, and
 | Styling    | CSS3 (custom properties, flexbox)         |
 | Logic      | Vanilla JavaScript (ES6+)                 |
 | Weather    | [Open-Meteo API](https://open-meteo.com/) |
-| Deployment | GitHub Pages (optional)                   |
+| Deployment | GitHub Pages                              |
 
 ## 📦 Getting Started
 
 ### Option 1 — Just open it
 
 ```bash
-git clone https://github.com/your-username/weather-app.git
+git clone https://github.com/BrokerRecord/weather-app.git
 cd weather-app
 # Open index.html in your browser
 ```
