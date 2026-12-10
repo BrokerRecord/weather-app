@@ -1,4 +1,4 @@
-# Contributing to Bro's Weather App
+# Contributing to My Weather App
 
 Thanks for your interest! 🎉 Here's how you can help.
 
